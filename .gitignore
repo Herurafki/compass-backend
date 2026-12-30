@@ -1,6 +1,5 @@
 .env
 node_modules
-server.js
 test-jwt.js
 verify-token.js
 db.js
