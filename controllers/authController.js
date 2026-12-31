@@ -8,11 +8,8 @@ const moment = require('moment-timezone');
 
 // Setup koneksi ke PostgreSQL
 const pool = new Pool({
-  user: 'postgres',
-  host: 'localhost',
-  database: 'data_compass',
-  password: '12345',
-  port: 5432,
+  connectionString: process.env.DATABASE_URL,
+  ssl: { rejectUnauthorized: false },
 });
 
 exports.verifyCode = async (req, res) => {

@@ -11,15 +11,6 @@ const authHeader = req.headers['authorization'];
   const token = authHeader.split(' ')[1];
     const secret = process.env.JWT_SECRET;
 
-  console.log('JWT_SECRET saat verify:', process.env.JWT_SECRET);
-  console.log("JWT_SECRET saat SIGN:", process.env.JWT_SECRET);
-  console.log("JWT_SECRET VERIFY:", JSON.stringify(process.env.JWT_SECRET));
-  console.log('Token yang akan diverifikasi:', token);
-  console.log('Secret:', secret);
-
-
-
-  console.log('Token yang diterima:', token);
 
   try {
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
